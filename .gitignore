@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Environment Variables (Secrets & DB URIs)
+.env
+.env.local
+.env.development
+.env.production
+
+# Logs & Debugging
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+logs/
+*.log
+
+# OS Generated Files
+.DS_Store
+Thumbs.db
+
+# Editor Specific Configuration (VS Code / JetBrains)
+.vscode/
+.idea/
+
+# Testing & Coverage
+coverage/
