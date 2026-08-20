@@ -10,8 +10,13 @@ const connectDB = require('./src/config/db');
 
 const PORT = process.env.PORT || 5000;
 
-connectDB().then(() => {
-  app.listen(PORT, () => {
-    console.log(`Server running in development mode on port ${PORT}`);
+connectDB()
+  .then(() => {
+    app.listen(PORT, () => {
+      console.log(`Server running in development mode on port ${PORT}`);
+    });
+  })
+  .catch((error) => {
+    console.error('Failed to connect to database:', error.message);
+    process.exit(1); // agar DB connect na ho to server start hi na ho
   });
-});
