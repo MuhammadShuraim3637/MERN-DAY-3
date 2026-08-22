@@ -1,6 +1,6 @@
-# Product Management System - REST API (MERN Stack - Day 2)
+# Product Management System - REST API (MERN Stack)
 
-A production-ready RESTful API for managing products built using Node.js, Express.js, and MongoDB (Mongoose). Features layered architecture, centralized async error handling, and environment-based configuration.
+A production-ready RESTful API for managing products built using Node.js, Express.js, and MongoDB (Mongoose). Features layered architecture, centralized async error handling, search filtering, and paginated responses.
 
 ---
 
@@ -32,21 +32,13 @@ server/
 
 
 
-🛠️ Tech Stack & Dependencies
-Runtime Environment: Node.js
+🚀 Key Features
+Complete CRUD Operations: Create, Read, Update, and Delete products.
 
-Framework: Express.js (v5.x)
+Search Functionality: Regex-based case-insensitive search across name, category, and description (/search?q=name).
 
-Database: MongoDB Atlas / Local MongoDB with Mongoose ORM
+Advanced Pagination: Efficient database query pagination using .skip() and .limit() with total count and page metadata (/paginate?page=1&limit=10).
 
-Dev Tools: Nodemon, Dotenv, CORS
+Centralized Error Handling: Global middleware paired with asyncHandler wrappers to handle asynchronous route errors cleanly.
 
-🚀 Getting Started
-Prerequisites
-Ensure you have the following installed on your local machine:
-
-Node.js (v18+ recommended)
-
-Git
-
-MongoDB Atlas Account or local MongoDB installed
+Layered Architecture: Clear separation of routes, controllers, services, and models.
